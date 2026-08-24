@@ -28,7 +28,7 @@ This project demonstrates an agentic workflow.
 
 ## Screenshots
 
-![Chat Interface](assets/Multi.jpg)
+![Chat Interface](assets/Multimod.jpg)
 
 ## Setup
 
